@@ -170,7 +170,7 @@
     "node-cache": "^5.1.2",
     "node-cron": "^3.0.0",
     "node-fetch": "^2.6.7",
-    "nodemailer": "^6.9.7",
+    "nodemailer": "^8.0.9",
     "openid-client": "^5.4.0",
     "ora": "^5.4.0",
     "pdf-parse": "^1.1.1",
