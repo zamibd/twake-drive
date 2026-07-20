@@ -131,7 +131,7 @@
     "amqp-connection-manager": "^3.7.0",
     "amqplib": "^0.8.0",
     "archiver": "^7.0.1",
-    "axios": "^1.6.8",
+    "axios": "^1.18.0",
     "bcrypt": "^5.0.1",
     "clamscan": "^2.4.0",
     "class-transformer": "^0.3.1",
