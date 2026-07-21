@@ -187,7 +187,7 @@
     "rxjs": "^6.6.3",
     "sharp": "^0.33.3",
     "short-uuid": "^4.2.2",
-    "socket.io": "^4.6.2",
+    "socket.io": "^4.8.3",
     "socket.io-client": "^4.7.5",
     "unoconv-promise": "^1.0.8",
     "unzipper": "^0.11.6",
